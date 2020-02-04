@@ -34,13 +34,13 @@ The Best Concept selected is Design Idea 2
 ||Able to throw disc at large distance|  7  |It works on high RPM motor so the wheel can rotate fast and throw at big distance  |
 | |Set distance| 0 | It can be done by varying motor speed  | 
 |  |Store disc|       14 |A steel can can be used to keep disc so that one after one disc comes   |
-|3|Semi automatic|   |           |
-| |Portability|   |   |    |
-||Able to throw disc at large distance| |   |   |
-| |Measure distance|  |   |   | 
-|  | Store disc|     |    |   |
-|4|Semi automatic|   |           |
-| |Portability|   |   |    |
-||Able to throw disc at large distance| |   |   |
-| |Measure distance|  |   |   | 
-|  | Store disc|     |    |   |
+|3|Semi automatic|  -6 | Handle should be rotated by man for wheel to rotate         |
+| |Portability| 0  |   same that of datum  |
+||Able to throw disc at large distance| -7|As Wheel is rotated by hand it can not throw disc at large distance |
+| |Set distance| -8 | Speed cannot be varied | 
+|  | Store disc|  0   | Disc Cannot be stored so have to keep one by one  |
+|4|Semi automatic| 0  | Same as the datum          |
+| |Portability|   0   |Can be moved easly|
+||Able to throw disc at large distance| 7   | As it works on drill wheel can rotate fast and throw disc at large distance  |
+| |Measure distance|- 8  |Speed of drill is difficult to control so quit difficult to measure  | 
+|  | Store disc|   0    | Disc should be put one by one   |
