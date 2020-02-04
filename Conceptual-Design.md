@@ -17,3 +17,27 @@
 |Cost|
 
 The Best Concept selected is
+
+## Justifications
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------| 
+|1|Semi automatic|   |           |
+| |Portability|   |   |    |
+||Able to throw disc at large distance| |   |   |
+| |Ease in working|  |   |   | 
+|  | Cost|     |    |   |
+|2|Semi automatic|   |           |
+| |Portability|   |   |    |
+||Able to throw disc at large distance| |   |   |
+| |Ease in working|  |   |   | 
+|  | Cost|     |    |   |
+|3|Semi automatic|   |           |
+| |Portability|   |   |    |
+||Able to throw disc at large distance| |   |   |
+| |Ease in working|  |   |   | 
+|  | Cost|     |    |   |
+|4|Semi automatic|   |           |
+| |Portability|   |   |    |
+||Able to throw disc at large distance| |   |   |
+| |Ease in working|  |   |   | 
+|  | Cost|     |    |   |
