@@ -19,7 +19,7 @@
 |Semi automatic| 6 |
 |Portability|  5 |
 |Able to throw disc at large distance|  7 |
-|Measure distance|  8  |
+|Set  distance|  8  |
 |Store disc|  7  |
 
 ## PUGH Chart
@@ -28,7 +28,7 @@
 |Semi automatic|6 |Datum|+|-|0|
 |Portability|5|Datum|0|0|0|
 |Able to throw disc at large distance|7|Datum|+|-|+|
-|Measure distance|8|Datum|0|-|-|
+|Set distance|8|Datum|0|-|-|
 |Store dics|7|Datum|++|0|0|
 |+ score||0|27|0|7|
 |- score||0|0|-25|-8|
@@ -42,7 +42,7 @@ The Best Concept selected is Design Idea 2
 |1|Semi automatic| |           |
 | |Portability|   |   |    |
 ||Able to throw disc at large distance| |   |   |
-| |Measure distance|  |   |   | 
+| |Set distance|  |   |   | 
 |  |Store disc|     |    |   |
 |2|Semi automatic|  6 |It works on the motor  |
 | |Portability|   0  |  Its is same that of datum  |
@@ -57,5 +57,5 @@ The Best Concept selected is Design Idea 2
 |4|Semi automatic| 0  | Same as the datum          |
 | |Portability|   0   |Can be moved easly|
 ||Able to throw disc at large distance| 7   | As it works on drill wheel can rotate fast and throw disc at large distance  |
-| |Measure distance|- 8  |Speed of drill is difficult to control so quit difficult to measure  | 
+| |Set distance|- 8  |Speed of drill is difficult to control so quit difficult to measure  | 
 |  | Store disc|   0    | Disc should be put one by one   |
