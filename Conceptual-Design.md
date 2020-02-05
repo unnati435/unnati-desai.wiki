@@ -1,3 +1,8 @@
+## Design Idea 1
+![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-05%20at%208.30.10%20AM.jpeg)
+
+
+
 ## Design Idea 3
  ![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.15.52%20PM.jpeg) 
 
