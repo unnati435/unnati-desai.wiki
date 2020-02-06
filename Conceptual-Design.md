@@ -1,15 +1,7 @@
-## Design Idea 1
-![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-05%20at%208.30.10%20AM.jpeg)
 
 ## Design Idea 2
 ![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.48.47%20PM.jpeg)
 
-## Design Idea 3
- ![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.15.52%20PM.jpeg) 
-
-## Design Idea 4
-
-![Image](https://github.com/unnati435/unnati-desai/blob/master/WhatsApp%20Image%202020-02-04%20at%2011.16.08%20PM%202222.jpeg)
 
 
 
@@ -18,12 +10,12 @@
 |----------|---------|
 |Semi automatic| 6 |
 |Portability|  5 |
-|Able to throw disc at large distance|  7 |
-|Set  distance|  8  |
-|Store disc|  7  |
+|Cost|  7 |
+||  8  |
+||  7 |
 
 ## PUGH Chart
-|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Objectives|Weight age|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Semi automatic|6 |Datum|+|-|0|
 |Portability|5|Datum|0|0|0|
